@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>我的五一我的假</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="phone" aria-label="我的五一我的假互动H5">
+      <div class="stage" id="stage">
+        <section class="page page-cover active" data-page="0">
+          <div class="status-bar">
+            <span>20:23</span>
+            <span class="signal">5G 100%</span>
+          </div>
+          <div class="music-toggle" id="musicToggle" role="button" tabindex="0" aria-pressed="false">
+            <span class="disc"></span>
+          </div>
+          <div class="cover-copy">
+            <p class="eyebrow">May Day Holiday</p>
+            <h1>我的五一<br />我的假</h1>
+            <p class="subtitle">把计划、行李和回忆装进一段会互动的假期。</p>
+          </div>
+          <button class="primary-btn start-btn" type="button" data-next>
+            <span>开启假期</span>
+            <i aria-hidden="true">›</i>
+          </button>
+          <div class="swipe-hint">点击继续 / 上滑翻页</div>
+        </section>
+
+        <section class="page page-plan" data-page="1">
+          <header class="page-head">
+            <p>DAY 1</p>
+            <h2>点亮我的行程</h2>
+          </header>
+          <div class="progress-track" aria-label="行程完成度">
+            <span id="planProgress"></span>
+          </div>
+          <div class="plan-list" id="planList">
+            <button class="plan-card" type="button" data-plan="1">
+              <span class="plan-time">08:30</span>
+              <strong>公园骑行</strong>
+              <small>沿河吹风，拍下第一张春天。</small>
+            </button>
+            <button class="plan-card" type="button" data-plan="2">
+              <span class="plan-time">14:00</span>
+              <strong>城市展览</strong>
+              <small>和朋友一起看一场有意思的展。</small>
+            </button>
+            <button class="plan-card" type="button" data-plan="3">
+              <span class="plan-time">19:30</span>
+              <strong>夜市散步</strong>
+              <small>给假期留一点热闹和烟火气。</small>
+            </button>
+          </div>
+          <p class="tip" id="planTip">点击行程卡片，为假期盖章。</p>
+          <button class="next-float" type="button" data-next aria-label="下一页">›</button>
+        </section>
+
+        <section class="page page-pack" data-page="2">
+          <header class="page-head">
+            <p>DAY 2</p>
+            <h2>拖进行李箱</h2>
+          </header>
+          <div class="suitcase" id="suitcase" aria-label="行李箱放置区域">
+            <div class="case-lid"></div>
+            <p id="packLabel">拖入 4 件物品</p>
+          </div>
+          <div class="items" id="items">
+            <button class="drag-item" type="button" data-item="camera" style="--x: 22px; --y: 352px">📷</button>
+            <button class="drag-item" type="button" data-item="water" style="--x: 100px; --y: 398px">🥤</button>
+            <button class="drag-item" type="button" data-item="book" style="--x: 188px; --y: 356px">📒</button>
+            <button class="drag-item" type="button" data-item="hat" style="--x: 236px; --y: 432px">👒</button>
+          </div>
+          <p class="tip">按住图标拖进箱子，行李会自动收纳。</p>
+          <button class="next-float" type="button" data-next aria-label="下一页">›</button>
+        </section>
+
+        <section class="page page-route" data-page="3">
+          <header class="page-head">
+            <p>DAY 3</p>
+            <h2>选择出发路线</h2>
+          </header>
+          <div class="map-board">
+            <svg class="route-lines" viewBox="0 0 260 286" aria-hidden="true">
+              <path id="pathCity" d="M35 232 C78 188, 103 166, 132 132 S196 72, 228 40" />
+              <path id="pathPark" d="M34 234 C64 210, 78 188, 91 158 C111 112, 168 119, 206 86" />
+              <path id="pathLake" d="M36 232 C81 236, 126 208, 139 174 C154 132, 137 89, 184 55" />
+            </svg>
+            <button class="pin home active" type="button" data-route="home" aria-label="起点">家</button>
+            <button class="pin city" type="button" data-route="city">展</button>
+            <button class="pin park" type="button" data-route="park">园</button>
+            <button class="pin lake" type="button" data-route="lake">湖</button>
+            <div class="route-note" id="routeNote">选择一个目的地，路线会为你点亮。</div>
+          </div>
+          <div class="route-actions">
+            <button type="button" data-route-button="city">看展</button>
+            <button type="button" data-route-button="park">野餐</button>
+            <button type="button" data-route-button="lake">湖边</button>
+          </div>
+          <button class="next-float" type="button" data-next aria-label="下一页">›</button>
+        </section>
+
+        <section class="page page-album" data-page="4">
+          <header class="page-head">
+            <p>DAY 4</p>
+            <h2>翻开照片墙</h2>
+          </header>
+          <div class="album-grid" id="albumGrid">
+            <button class="photo-card" type="button" data-memory="和朋友在桥边合影，风都是甜的。">
+              <span>骑行</span>
+            </button>
+            <button class="photo-card" type="button" data-memory="展厅里发现了最喜欢的蓝色海报。">
+              <span>看展</span>
+            </button>
+            <button class="photo-card" type="button" data-memory="把草地、汽水和笑声一起收藏。">
+              <span>野餐</span>
+            </button>
+            <button class="photo-card" type="button" data-memory="夜市灯亮起来，假期刚刚好。">
+              <span>夜晚</span>
+            </button>
+          </div>
+          <div class="memory-card" id="memoryCard">点击任意照片，写下一句假期记忆。</div>
+          <button class="next-float" type="button" data-next aria-label="下一页">›</button>
+        </section>
+
+        <section class="page page-final" data-page="5">
+          <div class="final-card">
+            <p class="eyebrow">Holiday Complete</p>
+            <h2>我的五一<br />已经装订成册</h2>
+            <p>我把认真休息、好好观察和积极生活放进这个假期。下一站，也会继续出发。</p>
+            <div class="score-row">
+              <span>行程 <b id="scorePlan">0</b>/3</span>
+              <span>行李 <b id="scorePack">0</b>/4</span>
+              <span>照片 <b id="scoreAlbum">0</b>/4</span>
+            </div>
+            <button class="primary-btn" type="button" id="replayBtn">
+              <span>再玩一次</span>
+              <i aria-hidden="true">↻</i>
+            </button>
+          </div>
+        </section>
+      </div>
+      <nav class="dots" id="dots" aria-label="页面进度"></nav>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
